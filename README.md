@@ -14,6 +14,8 @@ Read-only, zero-auth Remote MCP server (Streamable HTTP) and portable Agent Skil
 - **Docs & Browser Extension:** [dzialkopedia.pl/wtyczka#asystenci-ai](https://dzialkopedia.pl/wtyczka#asystenci-ai)
 
 [![Add to Cursor](https://img.shields.io/badge/Cursor-Add%20Działkopedia%20MCP-006C45?style=for-the-badge)](https://cursor.com/en-US/install-mcp?name=dzialkopedia&config=eyJ1cmwiOiJodHRwczovL2R6aWFsa29wZWRpYS5wbC9tY3AifQ==)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dzialkopedia-dzialkopedia-mcp-341d4066/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dzialkopedia-dzialkopedia-mcp-341d4066)
+
 
 ---
 
