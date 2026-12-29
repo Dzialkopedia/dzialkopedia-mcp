@@ -13,6 +13,8 @@ Read-only, zero-auth Remote MCP server (Streamable HTTP) and portable Agent Skil
 - **Agent Skills Discovery (v0.2.0):** `https://dzialkopedia.pl/.well-known/agent-skills/index.json`
 - **Docs & Browser Extension:** [dzialkopedia.pl/wtyczka#asystenci-ai](https://dzialkopedia.pl/wtyczka#asystenci-ai)
 
+[![Glama MCP Connector Score](https://glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia/badges/score.svg)](https://glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia)
+[![Glama MCP Server](https://glama.ai/mcp/servers/Dzialkopedia/dzialkopedia-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Dzialkopedia/dzialkopedia-mcp)
 [![Add to Cursor](https://img.shields.io/badge/Cursor-Add%20Działkopedia%20MCP-006C45?style=for-the-badge)](https://cursor.com/en-US/install-mcp?name=dzialkopedia&config=eyJ1cmwiOiJodHRwczovL2R6aWFsa29wZWRpYS5wbC9tY3AifQ==)
 
 ---
@@ -90,6 +92,15 @@ npx skills add Dzialkopedia/dzialkopedia-mcp
 - *"Gdzie kupię działkę budowlaną 1000 m² do 200 000 zł w dojeździe do 45 min od Poznania?"*
 - *"Znajdź działkę 71/66 w Pierwoszynie, sprawdź okolicę i etap planu ogólnego w gminie Kosakowo."*
 - *"Ile wyniosą dodatkowe koszty zakupu działki za 350 000 zł z kredytem 250 000 zł na rynku wtórnym?"*
+
+---
+
+## Try Online & Quality Score (Glama)
+
+You can inspect all 7 tools, check live uptime and TDQS quality score, or test the server directly in your browser using [Glama MCP Inspector](https://glama.ai/mcp/inspector):
+- **Glama MCP Server:** [glama.ai/mcp/servers/Dzialkopedia/dzialkopedia-mcp](https://glama.ai/mcp/servers/Dzialkopedia/dzialkopedia-mcp)
+- **Glama MCP Connector:** [glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia](https://glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia)
+- **Official MCP Registry:** `pl.dzialkopedia/dzialkopedia`
 
 ---
 

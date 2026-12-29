@@ -10,10 +10,10 @@
 | `suppressed` | Brak danych dla tego linku. | Powiedz tylko, że Działkopedia nie ma danych o tym ogłoszeniu. Nie zgaduj powodu. |
 | `unavailable` | Chwilowy błąd. | Poproś o ponowienie za chwilę. |
 
-Inne narzędzia: `find_parcel` zwraca `ok`, `not_found` albo `other_gmina` (działka jest, ale w innej gminie); `check_pog` zwraca `ok`, `needs_gmina` albo `no_data`.
+Inne narzędzia: `find_parcel` zwraca `ok`, `not_found`, `other_gmina` (działka jest w innej gminie lub innym powiecie) albo `unavailable` (rejestr chwilowo niedostępny); `check_pog` zwraca `ok`, `needs_gmina` albo `no_data`.
 
 Werdykty (`verdict.code` -> ton): `okazja` -> safe, `uczciwa` -> info, `zawyżona` -> caution, `znacznie_zawyżona` -> danger, `brak_danych` -> neutral.
 
-`brak_danych` oznacza za mało zweryfikowanych transakcji (poniżej 5). Nie mów "brak ryzyka" ani "brak problemów" - mów "brak danych" albo "brak potwierdzenia".
+`brak_danych` oznacza, że mamy mniej niż 5 zweryfikowanych transakcji lub brakuje średniej ceny do porównania. Podaj powód wskazany w odpowiedzi narzędzia. Nie mów "brak ryzyka" ani "brak problemów" - mów "brak danych" albo "brak potwierdzenia".
 
 Czas ogłoszenia: "w naszych danych od N dni" (od kiedy obserwujemy ogłoszenie). Brak obniżek: "nie odnotowaliśmy obniżek".

@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate JSON manifests and skill parity
+      - name: Validate JSON manifests and skill layout
         run: |
           python3 - <<'PY'
           import json
@@ -28,6 +28,14 @@ jobs:
           ]:
               data = json.loads(Path(p).read_text(encoding="utf-8"))
               assert data, f"empty {p}"
-          assert Path("SKILL.md").read_text(encoding="utf-8") == Path("skills/dzialkopedia/SKILL.md").read_text(encoding="utf-8")
-          print("All manifests valid and skill files in sync.")
+          assert not Path("SKILL.md").exists(), "Keep SKILL.md only in skills/dzialkopedia/ to avoid npx skills nested duplicates"
+          assert Path("GEMINI.md").read_text(encoding="utf-8").strip(), "empty GEMINI.md"
+          for req in [
+              "skills/dzialkopedia/SKILL.md",
+              "skills/dzialkopedia/references/metoda.md",
+              "skills/dzialkopedia/references/produkty.md",
+              "skills/dzialkopedia/references/stany.md",
+          ]:
+              assert Path(req).read_text(encoding="utf-8").strip(), f"empty {req}"
+          print("All 8 manifests valid and clean single-skill layout verified.")
           PY

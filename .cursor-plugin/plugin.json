@@ -1,7 +1,7 @@
 {
   "name": "dzialkopedia",
   "displayName": "Działkopedia",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Polish land plot prices from notarial deeds (RCN), 1 km surroundings, plan ogólny (POG), parcel finder, budget explorer, and purchase costs.",
   "author": {
     "name": "Działkopedia",

@@ -1,10 +1,3 @@
----
-name: dzialkopedia
-description: Polish land plot (działka) prices and surroundings from Działkopedia. Use when a user shares a Polish property listing link, asks if a plot price is fair, asks average prices in a gmina, what is being built nearby, where to buy a plot on a budget, to find a parcel by village and number, the plan ogólny stage of a gmina, or the costs of buying a plot.
-metadata:
-  mcp: https://dzialkopedia.pl/mcp
----
-
 # Działkopedia
 
 MCP `https://dzialkopedia.pl/mcp` (read-only):
@@ -25,4 +18,4 @@ Rules:
 4. Listing parcels are approximate; confirm the number with the seller.
 5. For valuations, keep this disclaimer verbatim: "Szacunek wartości rynkowej na podstawie danych transakcyjnych z Rejestru Cen Nieruchomości. Nie stanowi operatu szacunkowego w rozumieniu ustawy o gospodarce nieruchomościami. Dane mają charakter poglądowy."
 
-See `references/stany.md`, `references/metoda.md`, `references/produkty.md`.
+See `skills/dzialkopedia/references/stany.md`, `skills/dzialkopedia/references/metoda.md`, `skills/dzialkopedia/references/produkty.md`.
