@@ -1,0 +1,11 @@
+{
+  "name": "dzialkopedia",
+  "version": "1.1.1",
+  "description": "Polish land plot prices (RCN notarial deeds), 1 km surroundings, plan ogólny (POG), parcel finder, budget explorer, and purchase costs.",
+  "mcpServers": {
+    "dzialkopedia": {
+      "httpUrl": "https://dzialkopedia.pl/mcp"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}

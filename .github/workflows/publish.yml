@@ -1,0 +1,33 @@
+name: Validate MCP Manifest
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON manifests and skill parity
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for p in [
+              "server.json",
+              "mcp.json",
+              "gemini-extension.json",
+              ".claude-plugin/plugin.json",
+              ".claude-plugin/marketplace.json",
+              ".cursor-plugin/plugin.json",
+              ".cursor-plugin/mcp.json",
+              ".cursor-plugin/marketplace.json",
+          ]:
+              data = json.loads(Path(p).read_text(encoding="utf-8"))
+              assert data, f"empty {p}"
+          assert Path("SKILL.md").read_text(encoding="utf-8") == Path("skills/dzialkopedia/SKILL.md").read_text(encoding="utf-8")
+          print("All manifests valid and skill files in sync.")
+          PY

@@ -1,0 +1,14 @@
+{
+  "name": "dzialkopedia",
+  "owner": {
+    "name": "Działkopedia",
+    "url": "https://dzialkopedia.pl"
+  },
+  "plugins": [
+    {
+      "name": "dzialkopedia",
+      "source": ".",
+      "description": "Polish land plot prices (RCN), 1 km surroundings, plan ogólny (POG), parcel lookup, budget finder, and purchase costs."
+    }
+  ]
+}
