@@ -16,6 +16,8 @@ Read-only, zero-auth Remote MCP server (Streamable HTTP) and portable Agent Skil
 [![Glama MCP Connector Score](https://glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia/badges/score.svg)](https://glama.ai/mcp/connectors/pl.dzialkopedia/dzialkopedia)
 [![Glama MCP Server](https://glama.ai/mcp/servers/Dzialkopedia/dzialkopedia-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Dzialkopedia/dzialkopedia-mcp)
 [![Add to Cursor](https://img.shields.io/badge/Cursor-Add%20Działkopedia%20MCP-006C45?style=for-the-badge)](https://cursor.com/en-US/install-mcp?name=dzialkopedia&config=eyJ1cmwiOiJodHRwczovL2R6aWFsa29wZWRpYS5wbC9tY3AifQ==)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dzialkopedia-dzialkopedia-mcp-341d4066/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dzialkopedia-dzialkopedia-mcp-341d4066)
+
 
 ---
 
